@@ -41,9 +41,8 @@ const AddProj = () => {
                 <dialog 
                     ref={dialogRef} 
                     onClose={handleClose} 
-                    className="flex flex-col py-5"
-                >
-                    <span>Number: {CVStore.id_proj}</span>
+                    className="flex flex-col py-5 items-center w-1/2 h-1/2">
+                    <span className="mb-2">Number: {CVStore.id_proj}</span>
                     <div className="flex flex-col">
                         <ProjName />
                         <ProjDescribe />

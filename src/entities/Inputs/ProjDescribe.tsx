@@ -4,12 +4,11 @@ import '../../shared/styles/Input.css';
 
 const ProjDescribe = () =>{
     return(
-        <input
-        type="text"
+        <textarea
         className="mb-5"
         value={CVStore.proj[CVStore.id_proj]?.[1] || ''}
         onChange={(e)=>CVStore.proj[CVStore.id_proj][1] = e.target.value}
-        placeholder="Project Description"/>
+        placeholder="Project Description"></textarea>
     );
 }
 export default observer(ProjDescribe);

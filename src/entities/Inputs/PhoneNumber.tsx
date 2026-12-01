@@ -12,7 +12,6 @@ const PhoneNumber = () =>{
             placeholder="Phone Number"
             value={phonenumber}
             onChange={(e)=>setPhonenumber(CVStore.phonenumber = e.target.value)}
-            maxLength={12}
             pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
             required
         />

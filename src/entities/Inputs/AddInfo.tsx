@@ -7,8 +7,7 @@ const AddInfo = () =>{
     const {addInfo, setAddInfo} = FCAddInfo();
 
     return(
-        <input
-        type="text"
+        <textarea
         value={addInfo}
         onChange={(e)=>setAddInfo(CVStore.inform = e.target.value)}
         placeholder="Addition information"

@@ -12,7 +12,6 @@ const Email = () => {
                 placeholder="Email"
                 value={email}
                 onChange={(e) => setEmail(CVStore.email = e.target.value)}
-                maxLength={20}
                 required
         />
     );

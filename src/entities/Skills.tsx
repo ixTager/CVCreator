@@ -1,6 +1,5 @@
 import HardSkills from "./Inputs/HardSkills";
 import SoftSkills from "./Inputs/SoftSkills";
-import XYZ from "./Inputs/XYZ";
 
 export default function Skills() {
     return(
@@ -8,7 +7,6 @@ export default function Skills() {
             <div className="flex flex-col justify-center mr-3 mt-3">
                 <p>Hard Skills</p>
                 <p>Soft skills</p>
-                <p>XYZ</p>
             </div>
 
             <div className="flex flex-col mb-2">
@@ -21,7 +19,6 @@ export default function Skills() {
                 <div className="flex-col flex justify-center items-center gap-y-2">
                     <HardSkills />
                     <SoftSkills />
-                    <XYZ />
                 </div>
             </div>
         </div>

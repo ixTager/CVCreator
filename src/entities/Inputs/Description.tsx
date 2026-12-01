@@ -9,7 +9,7 @@ const Description = () =>{
     return(
             <input
             type="text"
-            placeholder="Desctiption"
+            placeholder="Description"
             value={description}
             onChange={(e)=>setDescription(CVStore.description = e.target.value)}
             maxLength={200}

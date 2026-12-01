@@ -8,7 +8,6 @@ import Title from "../entities/Inputs/Title";
 import AddExp from "../entities/AddExp";
 import Image from "../entities/Inputs/Image";
 import Birth from "../entities/Inputs/Birth";
-import Objective from "../entities/Inputs/Objective";
 import AddProj from "../entities/AddProj";
 import Skills from "../entities/Skills";
 import AddInfo from "../entities/Inputs/AddInfo";
@@ -28,7 +27,6 @@ export default function Inputs(){
                 <PhoneNumber />
                 <Image />
                 <Birth />
-                <Objective />
                 <AddInfo />
                 <Skills />
             </div>

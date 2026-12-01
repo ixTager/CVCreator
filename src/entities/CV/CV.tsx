@@ -20,7 +20,7 @@ const CV = () => {
 
 
     return(
-        <div ref={contentRef} className="w-1/2 h-full flex bg-white text-black px-5">
+        <div ref={contentRef} className="w-full min-h-screen flex items-stretch bg-white text-black px-5">
             <div className="flex flex-col gap-3 border-r pr-3 w-1/4">
                 {imageURL != ""?
                 (
@@ -43,25 +43,25 @@ const CV = () => {
                 )
                 }
 
-                <p className="font-medium text-xl mb-3 text-wrap max-lg:text-lg">Personal infomation</p>
-                <p className="font-medium text-lg max-lg:text-base">Name</p>
+                <p className="font-medium text-xl mb-3 text-wrap max-lg:text-lg">Личная информация</p>
+                <p className="font-medium text-lg max-lg:text-base">Имя</p>
                 <p className="font-sans mb-2">
                     {CVStore.firstName} {CVStore.lastName}
                 </p>
 
-                <p className="font-medium text-lg max-lg:text-base">Address</p>
+                <p className="font-medium text-lg max-lg:text-base">Город проживания</p>
                 <p className="font-sans mb-2">
                     {CVStore.address}
                 </p>
 
-                <p className="font-medium text-lg text-pretty max-lg:text-balance">Phone Number</p>
+                <p className="font-medium text-lg text-pretty max-lg:text-balance">Номер телефона</p>
                 <p className="font-sans mb-2">{CVStore.phonenumber}</p>
 
-                <p className="font-medium text-lg text-pretty max-lg:text-balance">Date of birth</p>
+                <p className="font-medium text-lg text-pretty max-lg:text-balance">День рождения</p>
                 <p className="font-sans mb-2">{CVStore.birth}</p>
 
 
-                <p className="font-medium text-lg max-sm:text-base">Email</p>
+                <p className="font-medium text-lg max-sm:text-base">Почта</p>
                 <p className="font-sans">{CVStore.email}</p>
 
                 <div className="flex mt-auto">
@@ -74,7 +74,7 @@ const CV = () => {
 
             </div>
 
-            <div className="flex flex-col pl-5 w-full py-5 ">
+            <div className="flex flex-col pl-5 w-full py-5">
                 <div className="text-lg wrap-break-word">
                     <p className="font-medium text-lg max-sm:text-base">{CVStore.firstName} {CVStore.lastName}</p>
                     <p className="font-sans text-lg">{CVStore.description}</p>
@@ -82,7 +82,7 @@ const CV = () => {
 
                 <hr className="my-3"/>
 
-                <p className="font-medium text-lg mb-2 max-lg:text-base">Work Experience</p>
+                <p className="font-medium text-lg mb-2 max-lg:text-base">Опыт работы</p>
 
                 {Object.keys(CVStore.experience).map((id)=>{
                     const el = CVStore.experience[id];
@@ -97,21 +97,14 @@ const CV = () => {
                     }
                 })}
 
-                <hr className="my-3"/>
-
-                <p className="font-medium text-lg max-sm:text-base mb-2">Objective</p>
-                <p className="mb-5 font-sans text-pretty max-lg:text-balance">
-                    {CVStore.objective}
-                </p>
-
                 <hr className="mb-3"/>
 
-                <p className="mb-1 font-medium text-lg max-sm:text-base mb-2">Skills</p>
+                <p className="mb-1 font-medium text-lg max-sm:text-base mb-2">Навыки</p>
                 <Skills />
 
                 <hr className="my-3"/>
 
-                <p className="mb-5 font-medium text-lg max-sm:text-base mb-2">Additional information</p>
+                <p className="mb-5 font-medium text-lg max-sm:text-base mb-2">Дополнительная информация</p>
 
                 <p className="mb-5 font-sans text-pretty max-lg:text-balance">
                     {CVStore.inform}
@@ -119,7 +112,7 @@ const CV = () => {
 
                 <hr className="mb-3"/>
 
-                <p className="font-medium text-lg max-sm:text-base mb-2">Projects</p>
+                <p className="font-medium text-xl max-sm:text-base mb-5">Реализованные проекты</p>
 
                 {Object.keys(CVStore.proj).map((id)=>{
                     const el = CVStore.proj[id];
